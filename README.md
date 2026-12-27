@@ -4,7 +4,7 @@
 Meina Chen, Yihong Tang, and Kehai Chen<br>
 *Findings of EMNLP 2025*
 
-[Paper](https://aclanthology.org/2025.findings-emnlp.692.pdf) · [Installation](#installation) · [Usage](#usage) · [Configuration](#configuration) · [Citation](#citation) · [中文复现指南](supplementary/README.zh-CN.md)
+[Paper](https://aclanthology.org/2025.findings-emnlp.692.pdf) · [Installation](#installation) · [Usage](#usage) · [Configuration](#configuration) · [Citation](#citation)
 
 How can we rank candidate edits when a language model only returns text? PGEA asks the model for label guesses and verbal confidence ratings. It uses the resulting class scores to compare word substitutions and merges, searching for edits that change the prediction while preserving the meaning of the input.
 
